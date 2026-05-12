@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 Page Not Found - EduPrep Hub</title>
+    <meta name="robots" content="noindex, follow">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <style>
+        .error-page {
+            min-height: 80vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 4rem 20px;
+        }
+        .error-code {
+            font-size: 8rem;
+            font-weight: 800;
+            color: var(--primary-color);
+            line-height: 1;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> EduPrep Hub
+            </a>
+                        <div class="nav-actions">
+                <button class="nav-icon-btn" id="nav-search-btn" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="nav-icon-btn" id="theme-toggle-btn" title="Toggle Dark Mode"><i class="fa-regular fa-moon"></i></button>
+                <button id="hamburger" class="hamburger"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="error-page">
+        <div class="container">
+            <div class="error-code">404</div>
+            <h1 style="margin-bottom: 1rem;">Oops! Page Not Found</h1>
+            <p style="color: var(--text-muted); max-width: 500px; margin: 0 auto 2rem;">The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.</p>
+            <a href="index.html" class="btn btn-primary"><i class="fa-solid fa-house"></i> Back to Homepage</a>
+        </div>
+    </main>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>

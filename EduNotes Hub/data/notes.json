@@ -1,0 +1,52 @@
+[
+    {
+        "id": "n1",
+        "title": "Current Affairs 2026",
+        "category": "CSS",
+        "description": "Complete notes covering domestic and international events for the year.",
+        "fileSize": "2.4 MB",
+        "dateAdded": "2026-05-10",
+        "featured": true,
+        "new": true
+    },
+    {
+        "id": "n2",
+        "title": "Everyday Science",
+        "category": "FPSC",
+        "description": "Most repeated topics and questions compiled from past papers.",
+        "fileSize": "1.8 MB",
+        "dateAdded": "2026-04-25",
+        "featured": true,
+        "new": false
+    },
+    {
+        "id": "n3",
+        "title": "Writing Task 2 Vocab",
+        "category": "IELTS",
+        "description": "High-scoring vocabulary and band 9 essay structures.",
+        "fileSize": "1.2 MB",
+        "dateAdded": "2026-05-01",
+        "featured": true,
+        "new": true
+    },
+    {
+        "id": "n4",
+        "title": "Biology Quick Revision",
+        "category": "MDCAT",
+        "description": "Short notes and diagrams for last-minute MDCAT biology revision.",
+        "fileSize": "3.5 MB",
+        "dateAdded": "2026-03-15",
+        "featured": false,
+        "new": false
+    },
+    {
+        "id": "n5",
+        "title": "Basic Mathematics",
+        "category": "NTS",
+        "description": "Formulas, shortcuts, and practice questions for quantitative section.",
+        "fileSize": "1.5 MB",
+        "dateAdded": "2026-05-05",
+        "featured": false,
+        "new": true
+    }
+]

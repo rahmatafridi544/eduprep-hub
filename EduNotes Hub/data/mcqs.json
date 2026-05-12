@@ -1,0 +1,38 @@
+[
+    {
+        "id": "m1",
+        "title": "500+ General Knowledge MCQs",
+        "category": "General Knowledge",
+        "description": "A comprehensive compilation of repeated GK questions from previous CSS and FPSC exams.",
+        "fileSize": "3.1 MB",
+        "dateAdded": "May 10, 2026",
+        "featured": true
+    },
+    {
+        "id": "m2",
+        "title": "Pakistan Affairs MCQs Bank",
+        "category": "Pakistan Affairs",
+        "description": "Post-partition to current events. Highly recommended for all federal job tests.",
+        "fileSize": "2.5 MB",
+        "dateAdded": "May 08, 2026",
+        "featured": true
+    },
+    {
+        "id": "m3",
+        "title": "Everyday Science Chapter-wise",
+        "category": "Science",
+        "description": "Biology, Physics, and Chemistry basic concepts tested in PPSC and NTS.",
+        "fileSize": "4.2 MB",
+        "dateAdded": "May 05, 2026",
+        "featured": false
+    },
+    {
+        "id": "m4",
+        "title": "English Vocabulary & Grammar",
+        "category": "English",
+        "description": "Synonyms, antonyms, prepositions, and sentence correction MCQs with answers.",
+        "fileSize": "1.8 MB",
+        "dateAdded": "May 01, 2026",
+        "featured": true
+    }
+]

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Results - EduPrep Hub</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i> EduPrep Hub
+            </a>
+            <nav id="nav-menu" class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="categories.html">Exams</a></li>
+                <li><a href="notes.html">Notes</a></li>
+                <li><a href="mcqs.html">MCQs</a></li>
+                <li><a href="past-papers.html">Past Papers</a></li>
+                <li><a href="blog.html">Blog</a></li>
+            </nav>
+                        <div class="nav-actions">
+                <button class="nav-icon-btn" id="nav-search-btn" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="nav-icon-btn" id="theme-toggle-btn" title="Toggle Dark Mode"><i class="fa-regular fa-moon"></i></button>
+                <button id="hamburger" class="hamburger"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <div class="container">
+                <h1>Search Results</h1>
+                <div class="search-container mt-2">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" class="search-input" value="CSS Notes" placeholder="Search...">
+                </div>
+            </div>
+        </div>
+
+        <section class="py-5">
+            <div class="container content-layout">
+                <div class="main-content">
+                    <p style="margin-bottom: 2rem;">Showing 3 results for "<strong>CSS Notes</strong>"</p>
+                    
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h3><a href="notes.html" style="color: var(--primary-color);">CSS Current Affairs Notes 2026</a></h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Complete notes covering domestic and international events for the CSS exam...</p>
+                    </div>
+                    
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h3><a href="test-prep.html" style="color: var(--primary-color);">How to Prepare for CSS in 6 Months</a></h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">A comprehensive guide and strategy for clearing the CSS exam with limited time...</p>
+                    </div>
+                    
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <h3><a href="past-papers.html" style="color: var(--primary-color);">CSS Past Papers Compilation</a></h3>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin-top: 0.5rem;">Download all past papers for CSS compulsory and optional subjects in PDF format...</p>
+                    </div>
+
+                </div>
+
+                <aside class="sidebar">
+                    <div class="widget">
+                        <h4>Filter Results</h4>
+                        <ul>
+                            <li><label><input type="checkbox" checked> Notes</label></li>
+                            <li><label><input type="checkbox" checked> Guides</label></li>
+                            <li><label><input type="checkbox" checked> Past Papers</label></li>
+                            <li><label><input type="checkbox"> MCQs</label></li>
+                        </ul>
+                        <button class="btn btn-outline" style="width: 100%; margin-top: 1rem;">Apply Filters</button>
+                    </div>
+                </aside>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 EduPrep Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>

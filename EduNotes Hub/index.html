@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPrep Hub | Education Platform</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+    <!-- Topbar -->
+    <div class="topbar">
+        <i class="fa-solid fa-bolt"></i> Daily MCQs, Free Notes, Past Papers & Expert Guides for CSS, PMS, NTS, MDCAT, IELTS & more!
+    </div>
+
+    <!-- Navbar -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-graduation-cap"></i> EduPrep Hub</a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html" class="text-primary font-bold">Home</a>
+                <a href="categories.html">Exams <i class="fa-solid fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                <a href="notes.html">Notes</a>
+                <a href="mcqs.html">MCQs</a>
+                <a href="past-papers.html">Past Papers</a>
+                <a href="blog.html">Blog</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="nav-icon-btn" id="nav-search-btn" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="nav-icon-btn" id="theme-toggle-btn" title="Toggle Dark Mode"><i class="fa-regular fa-moon"></i></button>
+                <button id="hamburger" class="hamburger"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero-grid">
+                <!-- Left Content -->
+                <div class="hero-left">
+                    <span class="tag">#1 Education Platform in Pakistan & Worldwide</span>
+                    <h1>Your Journey to <span class="text-primary">Success</span> Starts Here</h1>
+                    <p>Access quality study materials, expert notes, MCQs, past papers and preparation tips for CSS, PMS, FPSC, NTS, MDCAT, IELTS and more - 100% Free.</p>
+                    
+                    <div class="hero-search" style="position: relative;">
+                        <input type="text" id="main-search" placeholder="Search for CSS, NTS, MDCAT..." autocomplete="off">
+                        <button class="btn btn-primary" id="search-btn">Search</button>
+                        <div id="search-suggestions" class="suggestions-box"></div>
+                    </div>
+
+                    <div class="trust-badges">
+                        <span><i class="fa-solid fa-user-shield"></i> 100% Free</span>
+                        <span><i class="fa-solid fa-check-circle"></i> Expert Verified</span>
+                        <span><i class="fa-solid fa-clock-rotate-left"></i> Updated Daily</span>
+                        <span><i class="fa-solid fa-ban"></i> No Hidden Costs</span>
+                    </div>
+                </div>
+
+                <!-- Center Image & Widgets -->
+                <div class="hero-center">
+                    <div class="hc-bg-circle"></div>
+                    <img src="./assets/img/happy_student_hero.png" alt="Happy Student">
+                    
+                    <div class="floating-widget fw-1">
+                        <div class="fw-icon text-primary"><i class="fa-solid fa-bullseye"></i></div>
+                        <div>
+                            <div style="font-size: 0.7rem; color: var(--text-muted);">Daily Goal</div>
+                            <div class="font-bold">7/10 <span style="font-size:0.65rem; font-weight:normal;">MCQs Solved</span></div>
+                        </div>
+                    </div>
+                    
+                    <div class="floating-widget fw-2">
+                        <div class="fw-icon text-primary"><i class="fa-solid fa-fire"></i></div>
+                        <div>
+                            <div style="font-size: 0.7rem; color: var(--text-muted);">Study Streak</div>
+                            <div class="font-bold">12 <span style="font-size:0.65rem; font-weight:normal;">Days</span></div>
+                        </div>
+                    </div>
+
+                    <div class="floating-widget fw-3">
+                        <div class="fw-icon text-primary"><i class="fa-solid fa-chart-line"></i></div>
+                        <div>
+                            <div style="font-size: 0.7rem; color: var(--text-muted);">Progress</div>
+                            <div class="font-bold text-success" style="color: #22c55e;">75% <span style="font-size:0.65rem; font-weight:normal;">Keep Going</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Ad -->
+                <div class="hero-right">
+                    <div class="ad-card">
+                        <h3 style="font-size: 1.4rem; line-height: 1.2;">Study Smart,<br>Score High!</h3>
+                        <p style="font-size: 0.85rem; color: #cbd5e1;">Top Quality Notes,<br>MCQs & Past Papers</p>
+                        <button class="btn btn-primary" style="background:#fff; color:var(--dark-blue); width: 100%;">Download Now</button>
+                        <i class="fa-solid fa-graduation-cap" style="font-size: 5rem; margin-top: 1rem; opacity: 0.8;"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <!-- Promo Banner -->
+            <div class="promo-banner">
+                <div>
+                    <h2 style="color: #fff; margin-bottom: 0.5rem; font-size: 1.8rem;">Achieve More with<br>Premium Preparation</h2>
+                </div>
+                <div>
+                    <button class="btn btn-primary" style="background: #fff; color: var(--dark-blue);">Learn More <i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="stats-bar">
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-regular fa-file-lines"></i></div>
+                    <div class="stat-info"><h4>10,000+</h4><p>Study Notes</p></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-list-check"></i></div>
+                    <div class="stat-info"><h4>25,000+</h4><p>Practice MCQs</p></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-landmark"></i></div>
+                    <div class="stat-info"><h4>50+</h4><p>Exams Covered</p></div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-icon"><i class="fa-solid fa-user-group"></i></div>
+                    <div class="stat-info"><h4>100,000+</h4><p>Happy Students</p></div>
+                </div>
+            </div>
+
+            <!-- Categories -->
+            <div class="text-center mb-2 mt-2">
+                <h2>Popular Exam Categories</h2>
+                <p class="text-muted" style="font-size:0.9rem;">Choose your exam and get the best study material</p>
+            </div>
+            <div class="grid-cols-6 mb-2">
+                <a href="exam-css.html" class="card category-card">
+                    <i class="fa-solid fa-building-columns"></i>
+                    <h3>CSS / PMS</h3>
+                    <p>Federal & Provincial</p>
+                </a>
+                <a href="exam-fpsc.html" class="card category-card">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <h3>FPSC / PPSC</h3>
+                    <p>Govt. Jobs Prep</p>
+                </a>
+                <a href="exam-nts.html" class="card category-card">
+                    <i class="fa-solid fa-list-ol"></i>
+                    <h3>NTS</h3>
+                    <p>Test Preparation</p>
+                </a>
+                <a href="exam-mdcat.html" class="card category-card">
+                    <i class="fa-solid fa-stethoscope"></i>
+                    <h3>MDCAT</h3>
+                    <p>Medical Entry Test</p>
+                </a>
+                <a href="exam-ielts.html" class="card category-card">
+                    <i class="fa-solid fa-earth-americas"></i>
+                    <h3>IELTS</h3>
+                    <p>International Test</p>
+                </a>
+                <a href="#" class="card category-card" style="background: var(--primary-light); border-color: transparent;">
+                    <i class="fa-solid fa-ellipsis" style="margin-bottom:1rem;"></i>
+                    <h3 class="text-primary">More</h3>
+                    <p class="text-primary">All Categories</p>
+                </a>
+            </div>
+            <div class="text-center mb-2" style="margin-bottom: 4rem;">
+                <a href="categories.html" class="btn btn-primary" style="padding: 0.5rem 1.5rem;">View All Categories</a>
+            </div>
+
+            <!-- MAIN LAYOUT -->
+            <div class="layout-container">
+                
+                <!-- Main Content (70%) -->
+                <div class="layout-main">
+                    
+                    <!-- Latest Study Notes -->
+                    <div class="section-header">
+                        <h2>Latest Study Notes</h2>
+                        <a href="notes.html">View All Notes <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div id="notes-container" class="grid-cols-3 mb-2" data-limit="3">
+                        <!-- JSON Data Will Inject Here. Skeleton for now. -->
+                    </div>
+
+                    <!-- Promo Banner Inner -->
+                    <div class="promo-banner" style="margin: 3rem 0; padding: 2rem; background: linear-gradient(135deg, #1e3a8a, #2563eb);">
+                        <div>
+                            <h2 style="color: #fff; font-size: 1.5rem; margin-bottom: 0.5rem;">Unlock Your Potential</h2>
+                            <p style="color: #cbd5e1; font-size: 0.9rem;">With The Right Preparation</p>
+                        </div>
+                        <button class="btn btn-primary" style="background:#fff; color:var(--dark-blue);">Explore Now</button>
+                    </div>
+
+                    <!-- Practice MCQs -->
+                    <div class="section-header">
+                        <h2>Practice MCQs</h2>
+                        <a href="mcqs.html">View All MCQs <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div id="mcqs-container" class="grid-cols-3 mb-2" data-limit="3">
+                         <!-- JSON Data Will Inject Here -->
+                    </div>
+
+                    <!-- Latest Blog Posts -->
+                    <div class="section-header" style="margin-top:3rem;">
+                        <h2>Latest Blog Posts</h2>
+                        <a href="blog.html">View All Blog <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div id="blog-container" class="grid-cols-3 mb-2" data-limit="3">
+                        <!-- JSON Data Will Inject Here -->
+                    </div>
+
+                    <!-- Testimonials -->
+                    <div class="testimonials-section">
+                        <h2>Trusted by Thousands of Students</h2>
+                        <div class="testimonials-grid">
+                            <div class="card testimonial-card">
+                                <div class="stars">★★★★★</div>
+                                <p>"EduPrep Hub has the best CSS notes. It helped me crack my exam in first attempt!"</p>
+                                <div class="testimonial-user">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="User">
+                                    <div>
+                                        <div class="font-bold" style="font-size:0.85rem;">Ali Raza</div>
+                                        <div style="font-size:0.75rem; color:var(--text-muted);">CSS Officer</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card testimonial-card">
+                                <div class="stars">★★★★★</div>
+                                <p>"The MCQs are updated daily. The explanations are very helpful."</p>
+                                <div class="testimonial-user">
+                                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User">
+                                    <div>
+                                        <div class="font-bold" style="font-size:0.85rem;">Fatima Bilal</div>
+                                        <div style="font-size:0.75rem; color:var(--text-muted);">NTS Qualifier</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="card testimonial-card">
+                                <div class="stars">★★★★★</div>
+                                <p>"Used their IELTS vocabulary lists and scored 8.0 band overall. Highly recommended!"</p>
+                                <div class="testimonial-user">
+                                    <img src="https://randomuser.me/api/portraits/men/67.jpg" alt="User">
+                                    <div>
+                                        <div class="font-bold" style="font-size:0.85rem;">Usman Tariq</div>
+                                        <div style="font-size:0.75rem; color:var(--text-muted);">Student Visa, UK</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- FAQ -->
+                    <div class="faq-section">
+                        <h2 style="margin-bottom:1.5rem;">Frequently Asked Questions</h2>
+                        <a href="#" style="float:right; color:var(--primary-color); font-size:0.85rem; font-weight:600; margin-top:-2.5rem;">View All FAQs <i class="fa-solid fa-arrow-right"></i></a>
+                        
+                        <div class="faq-item">
+                            <button class="faq-question">Are the study materials completely free? <i class="fa-solid fa-chevron-down"></i></button>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">How often are the MCQs updated? <i class="fa-solid fa-chevron-down"></i></button>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Do you cover International exams? <i class="fa-solid fa-chevron-down"></i></button>
+                        </div>
+                        <div class="faq-item">
+                            <button class="faq-question">Can I download the notes? <i class="fa-solid fa-chevron-down"></i></button>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Sidebar (30%) -->
+                <div class="layout-sidebar">
+                    
+                    <!-- Daily Quiz Challenge -->
+                    <div class="card quiz-widget mb-2">
+                        <div class="quiz-widget-header">
+                            <i class="fa-solid fa-trophy" style="color:#eab308; font-size:1.2rem;"></i> Daily Quiz Challenge
+                        </div>
+                        <p>Test your preparation daily and track your progress.</p>
+                        <div class="progress-circle">
+                            <div class="progress-value">7/10</div>
+                        </div>
+                        <div style="font-size:0.75rem; color:var(--text-muted); margin-bottom:1rem;">Questions Attempted</div>
+                        <button class="btn btn-primary" style="width:100%;">Start Challenge</button>
+                    </div>
+
+                    <!-- Vertical Ad 1 -->
+                    <div class="sidebar-ad purple-bg">
+                        <h3>Get Access to<br>Premium Content</h3>
+                        <ul style="text-align:left; font-size:0.85rem; margin-bottom:1.5rem; line-height:1.8;">
+                            <li><i class="fa-solid fa-circle-check" style="color:#a78bfa; margin-right:0.5rem;"></i> Expert Notes</li>
+                            <li><i class="fa-solid fa-circle-check" style="color:#a78bfa; margin-right:0.5rem;"></i> Past Papers</li>
+                            <li><i class="fa-solid fa-circle-check" style="color:#a78bfa; margin-right:0.5rem;"></i> MCQs</li>
+                            <li><i class="fa-solid fa-circle-check" style="color:#a78bfa; margin-right:0.5rem;"></i> Exam Tips</li>
+                        </ul>
+                        <button class="btn btn-primary" style="width:100%; background:rgba(255,255,255,0.2); border:1px solid rgba(255,255,255,0.4);">Join Now</button>
+                    </div>
+
+                    <!-- Vertical Ad 2 -->
+                    <div class="sidebar-ad" style="background: linear-gradient(135deg, #3b82f6, #1e3a8a);">
+                        <h3>Your Ad<br>Here</h3>
+                        <p style="font-size:0.85rem; margin-bottom:1.5rem; color:#cbd5e1;">Reach Thousands of Students Daily</p>
+                        <i class="fa-solid fa-bullhorn" style="font-size:4rem; opacity:0.5; margin-bottom:1.5rem; display:block;"></i>
+                        <button class="btn btn-primary" style="width:100%;">Advertise Now</button>
+                    </div>
+
+                    <!-- Newsletter -->
+                    <div class="newsletter-widget">
+                        <h3>Never Miss an Update!</h3>
+                        <p>Subscribe to receive the latest notes, MCQs, exam tips and updates directly in your inbox.</p>
+                        <form style="display:flex; gap:0.5rem;">
+                            <input type="email" placeholder="Enter your email address..." required style="margin:0; flex:1;">
+                            <button type="submit" class="btn btn-primary" style="background:var(--dark-blue); width:auto;">Subscribe</button>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div style="grid-column: span 2;">
+                    <div class="footer-logo">
+                        <i class="fa-solid fa-graduation-cap"></i> EduPrep Hub
+                    </div>
+                    <div class="footer-about">
+                        <p>The ultimate platform for Pakistan & international competitive exam preparation. Free notes, MCQs, past papers and expert guides.</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <div class="footer-contact">
+                        <span><i class="fa-solid fa-envelope"></i> support@eduprephub.com</span>
+                        <span><i class="fa-solid fa-phone"></i> +92 300 1234567</span>
+                        <span><i class="fa-solid fa-location-dot"></i> Tech Park, Islamabad</span>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="notes.html">Study Notes</a></li>
+                        <li><a href="mcqs.html">Practice MCQs</a></li>
+                        <li><a href="past-papers.html">Past Papers</a></li>
+                        <li><a href="blog.html">Latest Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div>&copy; 2026 EduPrep Hub. All rights reserved.</div>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>

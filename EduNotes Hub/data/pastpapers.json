@@ -1,0 +1,56 @@
+[
+    {
+        "id": "p1",
+        "title": "CSS English Essay (Compulsory)",
+        "category": "CSS",
+        "description": "Original past paper from the CSS 2024 Examination.",
+        "year": "2024",
+        "featured": true,
+        "fileUrl": "#"
+    },
+    {
+        "id": "p2",
+        "title": "FPSC Inspector Customs Solved",
+        "category": "FPSC",
+        "description": "Complete solved original paper with detailed explanations.",
+        "year": "2023",
+        "featured": true,
+        "fileUrl": "#"
+    },
+    {
+        "id": "p3",
+        "title": "MDCAT Official UHS Paper",
+        "category": "MDCAT",
+        "description": "UHS Biology, Physics, and Chemistry sections.",
+        "year": "2023",
+        "featured": true,
+        "fileUrl": "#"
+    },
+    {
+        "id": "p4",
+        "title": "NTS NAT / GAT Quantitative",
+        "category": "NTS",
+        "description": "Quantitative, Verbal, and Analytical reasoning portions.",
+        "year": "2024",
+        "featured": false,
+        "fileUrl": "#"
+    },
+    {
+        "id": "p5",
+        "title": "CSS Pakistan Affairs",
+        "category": "CSS",
+        "description": "Original past paper from the CSS 2023 Examination.",
+        "year": "2023",
+        "featured": true,
+        "fileUrl": "#"
+    },
+    {
+        "id": "p6",
+        "title": "IELTS Academic Reading Test",
+        "category": "IELTS",
+        "description": "Official Cambridge practice test with answer keys.",
+        "year": "2024",
+        "featured": false,
+        "fileUrl": "#"
+    }
+]

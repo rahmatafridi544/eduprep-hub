@@ -1,0 +1,29 @@
+[
+    {
+        "id": "b1",
+        "title": "How to Write a High-Scoring CSS English Essay",
+        "category": "CSS Strategy",
+        "excerpt": "The English Essay paper is the biggest hurdle. We break down the structure of a winning essay.",
+        "date": "May 12, 2026",
+        "image": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+        "featured": true
+    },
+    {
+        "id": "b2",
+        "title": "Top 10 Vocabulary Words for IELTS Writing Task 2",
+        "category": "IELTS Tips",
+        "excerpt": "Boost your Lexical Resource score with these high-frequency, complex words.",
+        "date": "May 8, 2026",
+        "image": "https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+        "featured": true
+    },
+    {
+        "id": "b3",
+        "title": "Overcoming Burnout During MDCAT Preparation",
+        "category": "Study Motivation",
+        "excerpt": "Learn how to manage your time, take effective breaks, and maintain mental health.",
+        "date": "April 28, 2026",
+        "image": "https://images.unsplash.com/photo-1517048676732-d65bc937f952?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+        "featured": true
+    }
+]

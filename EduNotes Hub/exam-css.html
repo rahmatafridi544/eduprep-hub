@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Preparation - EduPrep Hub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+    <div class="topbar">
+        <i class="fa-solid fa-bolt"></i> Daily MCQs, Free Notes, Past Papers & Expert Guides for CSS, PMS, NTS, MDCAT, IELTS & more!
+    </div>
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-graduation-cap"></i> EduPrep Hub</a>
+            <nav class="nav-menu" id="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="categories.html" class="text-primary font-bold">Exams <i class="fa-solid fa-chevron-down" style="font-size:0.7rem;"></i></a>
+                <a href="notes.html">Notes</a>
+                <a href="mcqs.html">MCQs</a>
+                <a href="past-papers.html">Past Papers</a>
+                <a href="blog.html">Blog</a>
+            </nav>
+                        <div class="nav-actions">
+                <button class="nav-icon-btn" id="nav-search-btn" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="nav-icon-btn" id="theme-toggle-btn" title="Toggle Dark Mode"><i class="fa-regular fa-moon"></i></button>
+                <button id="hamburger" class="hamburger"><i class="fa-solid fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <main style="padding: 4rem 0; min-height: 60vh;">
+        <div class="container">
+            <h1 style="margin-bottom: 2rem; text-align: center; font-size: 2.5rem;">CSS / PMS Preparation Guides</h1>
+            
+            <div class="layout-container">
+                <div class="layout-main">
+                    <div class="card" style="margin-bottom: 2rem;">
+                        <h2 style="color: var(--primary-color); margin-bottom: 1rem;">CSS Competitive Exam Preparation</h2>
+                        <p style="margin-bottom: 1rem;">The Central Superior Services (CSS) exam is Pakistan's most prestigious competitive examination. It recruits candidates for posts in the Federal Government.</p>
+                        <h3 style="margin-bottom: 0.5rem; font-size: 1.2rem;">Syllabus Breakdown:</h3>
+                        <ul style="list-style: disc; padding-left: 1.5rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+                            <li><strong>Compulsory Subjects (600 Marks):</strong> English Essay, English Précis, General Science & Ability, Current Affairs, Pakistan Affairs, Islamic Studies.</li>
+                            <li><strong>Optional Subjects (600 Marks):</strong> Choose from 7 different groups based on your academic background.</li>
+                        </ul>
+                        
+                        <h3 style="margin: 2rem 0 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem;">Study Notes</h3>
+                        <div id="notes-container" class="grid-cols-2" data-category="CSS"></div>
+                        
+                        <h3 style="margin: 3rem 0 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem;">Practice MCQs</h3>
+                        <div id="mcqs-container" class="grid-cols-2" data-category="CSS"></div>
+                        
+                        <h3 style="margin: 3rem 0 1rem; border-bottom: 2px solid var(--border-color); padding-bottom: 0.5rem;">Past Papers</h3>
+                        <div id="pastpapers-container" class="grid-cols-2" data-category="CSS"></div>
+        
+                    </div>
+                </div>
+                
+                <div class="layout-sidebar">
+                    <div class="card mb-2" style="padding: 1.5rem;">
+                        <h4 style="margin-bottom: 1rem;">Latest Updates</h4>
+                        <ul style="display:flex; flex-direction:column; gap:0.8rem; font-size: 0.9rem;">
+                            <li><a href="#" style="color:var(--text-muted)">CSS 2026 Schedule Released</a></li>
+                            <li><a href="#" style="color:var(--text-muted)">FPSC Inspector Customs Jobs</a></li>
+                            <li><a href="#" style="color:var(--text-muted)">New Syllabus Rules</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="sidebar-ad purple-bg">
+                        <h3>Get Access to<br>Premium Content</h3>
+                        <ul style="text-align:left; font-size:0.85rem; margin-bottom:1.5rem; line-height:1.8;">
+                            <li><i class="fa-solid fa-circle-check" style="color:#a78bfa; margin-right:0.5rem;"></i> Expert Notes</li>
+                            <li><i class="fa-solid fa-circle-check" style="color:#a78bfa; margin-right:0.5rem;"></i> Past Papers</li>
+                        </ul>
+                        <button class="btn btn-primary" style="width:100%; background:rgba(255,255,255,0.2); border:1px solid rgba(255,255,255,0.4);">Join Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+                        <div class="footer-grid">
+                <div style="grid-column: span 2;">
+                    <div class="footer-logo">
+                        <i class="fa-solid fa-graduation-cap"></i> EduPrep Hub
+                    </div>
+                    <div class="footer-about">
+                        <p>The ultimate platform for Pakistan & international competitive exam preparation. Free notes, MCQs, past papers and expert guides.</p>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Contact Us</h4>
+                    <div class="footer-contact">
+                        <span><i class="fa-solid fa-envelope"></i> support@eduprephub.com</span>
+                        <span><i class="fa-solid fa-phone"></i> +92 300 1234567</span>
+                        <span><i class="fa-solid fa-location-dot"></i> Tech Park, Islamabad</span>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="notes.html">Study Notes</a></li>
+                        <li><a href="mcqs.html">Practice MCQs</a></li>
+                        <li><a href="past-papers.html">Past Papers</a></li>
+                        <li><a href="blog.html">Latest Blog</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div>&copy; 2026 EduPrep Hub. All rights reserved.</div>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
